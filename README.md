@@ -89,7 +89,7 @@ python main.py
     ├── backendreceitas.py
     ├── backendveiculos.py
     │
-    ├── tela_series.py
+    │
     ├── tela_filmeseseries.py
     ├── tela_funcionarios.py
     ├── tela_jogos.py
