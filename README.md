@@ -122,6 +122,6 @@ Contribuições são bem-vindas!
 
 ## 🧑‍💻 Autor
 
-**Rodrigo Ferreira da Silva Filho**\
+**Rodrigo Ferreira**\
 📧 contato.rodrigo.tech@gmail.com\
-🔗 https://www.linkedin.com/in/rodrigo-ferreira-325527272/
+🔗 https://www.linkedin.com/in/rodrigo-ferreira-dev-br/
